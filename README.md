@@ -17,7 +17,7 @@ python3 -m http.server 8080 --directory site
 ```
 
 - Manual review: http://localhost:8080/
-- Start the guide immediately: http://localhost:8080/?demo=1
+- Start the guide immediately: http://localhost:8080/demo or http://localhost:8080/?demo=1
 
 ## Deploy
 

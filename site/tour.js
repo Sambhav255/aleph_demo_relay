@@ -531,5 +531,7 @@ guideMotion.addEventListener('change', () => {
     guidePause(guideRun, 'reduced motion enabled');
   }
 });
+const demoPath = location.pathname.replace(/\/+$/, '') || '/';
 if (document.documentElement.hasAttribute('data-autodemo') ||
-    new URLSearchParams(location.search).get('demo') === '1') startDemo();
+    new URLSearchParams(location.search).get('demo') === '1' ||
+    demoPath === '/demo') startDemo();

@@ -1,0 +1,15 @@
+.vercel/
+.venv/
+node_modules/
+.DS_Store
+.env*
+__pycache__/
+*.pyc
+.python-version
+READ_ME_SYNC.txt
+*-UPDATED.md
+*.v2.md
+report.refresh.md
+
+# Local-only history (not for public deploy)
+archive/
